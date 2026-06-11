@@ -1,0 +1,11 @@
+[
+  {
+    "id": "demo-1",
+    "to": "0x000000000000000000000000000000000000dEaD",
+    "amountEth": "0.0001",
+    "network": "sepolia",
+    "maxGasPriceGwei": 0.05,
+    "status": "pending",
+    "note": "Demo: execute when mainnet gas drops to/below 0.05 gwei"
+  }
+]

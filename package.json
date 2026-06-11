@@ -1,0 +1,20 @@
+{
+  "name": "gas-watcher-agent",
+  "version": "1.0.0",
+  "description": "Gas Price Watcher Agent — watches mainnet gas price and sends a queued transaction to a Ledger device for signing when it drops below a threshold.",
+  "private": true,
+  "scripts": {
+    "watch": "node src/watcher.js",
+    "screen": "node scripts/screen.js",
+    "approve": "node scripts/approve.js",
+    "reject": "node scripts/approve.js reject",
+    "reset": "node scripts/reset-queue.js"
+  },
+  "dependencies": {
+    "@ledgerhq/device-management-kit": "^1.6.0",
+    "@ledgerhq/device-signer-kit-ethereum": "^1.16.0",
+    "@ledgerhq/device-transport-kit-speculos": "^1.2.1",
+    "ethers": "^6.16.0",
+    "rxjs": "^7.8.2"
+  }
+}

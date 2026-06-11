@@ -1,0 +1,13 @@
+[
+  {
+    "id": "demo-1",
+    "to": "0x000000000000000000000000000000000000dEaD",
+    "amountEth": "0.0001",
+    "network": "sepolia",
+    "maxGasPriceGwei": 0.2,
+    "status": "failed",
+    "note": "Demo: execute when mainnet gas drops to/below 0.05 gwei",
+    "gasPriceAtExecutionGwei": 0.177601745,
+    "error": "insufficient funds for intrinsic transaction cost (transaction=\"0x02f87283aa36a772830f424084787e753c82520894000000000000000000000000000000000000dead865af3107a400080c001a05c2ebd7230b9a1b3bee66e2e7e1adeb08d836f43c36a84c0eac9493c41e7117ea03ed98ad18a446b865036a0a78fdb64fe8ae69c59eba6004b0ec2fdd7975ca231\", info={ \"error\": { \"code\": -32000, \"message\": \"insufficient funds for gas * price + value: balance 0, tx cost 142452622828000, overshot 142452622828000\" } }, code=INSUFFICIENT_FUNDS, version=6.16.0)"
+  }
+]
